@@ -1,0 +1,88 @@
+# Shopify Post-Purchase Message App
+
+## Overview
+A Shopify app that allows store owners to customize post-purchase thank you messages displayed to customers after checkout.
+
+## Features
+✅ Admin panel for message customization  
+✅ Real-time preview  
+✅ Character counter (500 max)  
+✅ Data persistence (LocalStorage for demo)  
+✅ Responsive design  
+✅ Clean, modern UI  
+
+## Tech Stack
+- **Frontend:** HTML, CSS, JavaScript
+- **Styling:** Custom CSS with gradient design
+- **Storage:** Browser LocalStorage (demo mode)
+- **Hosting:** StackBlitz
+
+## Live Demo
+[Your StackBlitz URL]/index.html
+
+## Features Implemented
+1. **Admin Panel** - Clean interface for store owners
+2. **Message Customization** - Text area with character limit
+3. **Live Preview** - See changes in real-time
+4. **Data Persistence** - Messages save and persist across sessions
+5. **Installation Flow** - Simulated app installation process
+
+## How It Works
+1. Store owner opens admin panel
+2. Customizes the post-purchase message
+3. Clicks "Save Message"
+4. Message is stored and will be displayed to customers after checkout
+
+## Future Enhancements
+- Backend API integration
+- MongoDB/PostgreSQL database
+- Shopify OAuth authentication
+- Post-purchase extension integration
+- Analytics dashboard
+
+## Assignment Notes
+Completed for Clockwork Shopify App Developer technical assessment.  
+Focused on core functionality, clean code, and user experience.
+
+## Video Demo
+[Your Loom video link]
+```
+
+---
+
+### 📧 Submit Your Assignment
+
+**Email them:**
+```
+Subject: Technical Assignment Submission - Shopify App Developer
+
+Hi,
+
+I've completed the technical assignment for the Shopify App Developer role. Please find my submission below:
+
+✅ GitHub Repository: [paste your GitHub link]
+✅ Live Demo: [paste your StackBlitz URL]/index.html
+✅ Video Walkthrough: [paste your Loom link]
+
+Project Summary:
+- Built a post-purchase message customization app
+- Clean, responsive admin interface
+- Data persistence with LocalStorage (demo mode)
+- Focused on user experience and code clarity
+
+Technical Approach:
+- Used StackBlitz for cloud-based development
+- Single HTML file with embedded CSS and JavaScript
+- Designed for easy future backend integration
+
+Notes:
+The current implementation uses browser storage for demo purposes. In production, this would integrate with:
+- Shopify OAuth for authentication
+- Backend API (Node.js/Express)
+- Database (MongoDB/PostgreSQL)
+- Shopify post-purchase extensions
+
+I'm happy to discuss the implementation and answer any questions!
+
+Best regards,
+Khushi Gupta
